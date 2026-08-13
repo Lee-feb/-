@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>天骏集团 - 天成致远 · 骏启华章</title>
+    <!-- 字体图标库：导航图标、板块图标 -->
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- 引入前端框架，快速搭建样式 -->
+    <script src="./sj/tailwindcss.css"></script>
+    <!-- 网站自定义主题配色 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF', //主蓝色
+                        secondary: '#0F4C81',//深蓝
+                        light: '#F4F7FA',//浅灰背景
+                        dark: '#333333'//正文黑色
+                    },
+                    fontFamily: {
+                        sans: ['Microsoft YaHei', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- 自定义动画、工具类 -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .banner-gradient {
+                background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6));
+            }
+            /* 卡片悬浮上浮+阴影效果 */
+            .card-hover {
+                @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-dark">
+<!-- ==========顶部导航栏 全局公用头部========== -->
+<header class="sticky top-0 z-50 bg-white shadow-md">
+    <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+        <!-- 左侧logo -->
+        <div class="flex items-center gap-2">
+            <i ><a href="#"><img src="./图片/天骏.png" width="100px"  alt=""></a></i>
+            <h1 class="text-[clamp(1.2rem,2vw,1.8rem)] font-bold text-secondary">
+            </h1>
+        </div>
+        <!-- 电脑端导航菜单 -->
+        <nav class="hidden md:flex gap-6 font-medium">
+            <a href="./天骏集团｜TJ‑GROUP 官方官网.html" class="text-primary hover:text-secondary">首页</a>
+            <a href="#about" class="hover:text-primary">集团简介</a>
+            <a href="#subsidiary" class="hover:text-primary">旗下分公司</a>
+            <a href="#advantage" class="hover:text-primary">核心优势</a>
+            <a href="#contact" class="hover:text-primary">联系我们</a>
+        </nav>
+        <!-- 移动端汉堡菜单按钮 -->
+        <button class="md:hidden text-xl" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+    <!-- 手机端下拉菜单 -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white px-4 py-2 shadow-sm">
+        <div class="flex flex-col gap-3 py-2">
+            <a href="./天骏集团｜TJ‑GROUP 官方官网.html" class="py-1 hover:text-primary">首页</a>
+            <a href="#about" class="py-1 hover:text-primary">集团简介</a>
+            <a href="#subsidiary" class="py-1 hover:text-primary">旗下分公司</a>
+            <a href="#advantage" class="py-1 hover:text-primary">核心优势</a>
+            <a href="#contact" class="py-1 hover:text-primary">联系我们</a>
+        </div>
+    </div>
+</header>
+<body>
+    <h1>天骏（福州）智能环保建材科技有限公司</h1>
+</body>
+</html>

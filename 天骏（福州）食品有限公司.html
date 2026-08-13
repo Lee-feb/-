@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>天骏（福州）食品有限公司｜生鲜农副、预制菜、进出口食品</title>
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="./sj/tailwindcss.css"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#165DFF",
+                        secondary: "#228B22",
+                        light: "#F8FAF8",
+                        dark: "#222222"
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .nav-active {
+            color: #165DFF;
+            border-bottom: 2px solid #165DFF;
+        }
+    </style>
+</head>
+
+<body class="bg-light text-dark overflow-x-hidden">
+    <!-- 顶部导航栏 白底黑字 -->
+    <header id="navbar" class="bg-white shadow-md fixed top-0 w-full z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="./天骏（福州）食品有限公司.html" class="flex items-center gap-2">
+                    <i class="fa-solid fa-drumstick-bite text-secondary text-2xl"></i>
+                    <span class="text-xl font-bold text-dark">天骏食品</span>
+                </a>
+                <!-- 桌面端导航 -->
+                <nav class="hidden md:flex gap-8 text-[15px]">
+                    <a href="./天骏集团TJ-GROUP 官方官网.html"
+                        class="nav-item py-4 hover:text-primary transition-colors">集团首页</a>
+                    <a href="#about" class="nav-item py-4 hover:text-primary transition-colors">公司简介</a>
+                    <a href="#product" class="nav-item py-4 hover:text-primary transition-colors">主营产品</a>
+                    <a href="#advantage" class="nav-item py-4 hover:text-primary transition-colors">企业优势</a>
+                    <a href="#contact" class="nav-item py-4 hover:text-primary transition-colors">在线咨询</a>
+                </nav>
+                <!--移动端菜单按钮-->
+                <button class="md:hidden text-xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!--头部横幅-->
+    <section class="pt-16 h-[420px] bg-gradient-to-r from-green-50 to-lime-100 flex items-center">
+        <div class="container mx-auto px-4">
+            <div class="max-w-xl">
+                <h1 class="text-[40px] font-bold mb-4 text-secondary">天骏（福州）食品有限公司</h1>
+                <p class="text-gray-600 text-lg">农副产品供应链｜预制菜研发｜进出口食品贸易｜生鲜配送服务</p>
+            </div>
+        </div>
+    </section>
+
+    <!--企业简介-->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-2">企业简介</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <p class="leading-8 text-gray-700">
+                        天骏(福州)食品有限公司是一家专业从事进出口食品贸易的外商独资企业，公司于2006年正式成立，注册资本达245万美元。
+                        进口业务板块，公司主营进口婴儿奶粉、进口麦片等营养健康食品，以及进口葡萄酒等特色饮品，同时囊括各类进口海产品
+                    </p>
+                    <p class="leading-8 text-gray-700 mt-3">
+                        在出口业务领域，公司充分发挥渠道与资源优势，专业代理出口福建特色食品，如海鲜水产、冻干蔬菜、农副产品、福建特色品牌食品等。
+                    </p>
+                </div>
+                <!-- 此处插入企业简介配图，替换src地址即可 -->
+                <div>
+                    
+                    <img src="./sj/图片/食品门头.png" width="450px" height="100px" alt="公司食品厂区实拍" >
+                    <!--注释：上方img标签为简介板块图片位，将本地图片放到网站目录，修改src路径 -->
+                </div>
+            </div>
+        </div>
+
+    </section>
+        <section id="product" class="py-16 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-2">主营进口贸易食品业务</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto"></div>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <!--农副生鲜图片插入位置 -->
+                    <img src="./sj/图片/螃蟹.jg" alt="澳洲奶粉麦片" class="w-full h-48 object-cover rounded mb-4">
+                    <!--注释：修改src更换生鲜食材图片 -->
+                    <i class="fa-solid fa-wheat-awn text-3xl text-secondary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">澳洲奶粉麦片</h3>
+                    <p class="text-gray-600">澳洲奶粉麦片</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <!--预制菜图片插入位置 -->
+                    <img src="./sj/图片/农副产品.jg" alt="澳洲海鲜龙虾" class="w-full h-48 object-cover rounded mb-4">
+                    <!--注释：修改src更换预制菜产品图 -->
+                    <i class="fa-solid fa-utensils text-3xl text-secondary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">澳洲海鲜龙虾</h3>
+                    <p class="text-gray-600">澳洲海鲜龙虾</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <!--零食礼盒图片插入位置 -->
+                    <img src="./sj/图片/鲜冻畜禽.jg" alt="澳洲鲜牛肉" class="w-full h-48 object-cover rounded mb-4">
+                    <!--注释：修改src更换食品礼盒图片 -->
+                    <i class="fa-solid fa-cookie text-3xl text-secondary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">澳洲鲜牛肉</h3>
+                    <p class="text-gray-600">澳洲鲜牛肉</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <!--进出口食品图片插入位置 -->
+                    <img src="./sj/图片/冻干蔬菜.pg" alt="澳洲葡萄酒" class="w-full h-48 object-cover rounded mb-4">
+                    <!--注释：修改src更换进出口冷链仓储图片 -->
+                    <i class="fa-solid fa-ship text-3xl text-secondary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">澳洲葡萄酒</h3>
+                    <p class="text-gray-600">澳洲葡萄酒</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--主营产品板块-->
+    <section id="product" class="py-16 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-2">主营出口贸易食品业务</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto"></div>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <!--农副生鲜图片插入位置 -->
+                    <img src="./sj/图片/螃蟹.jpg" alt="福建海鲜水产" class="w-full h-48 object-cover rounded mb-4">
+                    <!--注释：修改src更换生鲜食材图片 -->
+                    <i class="fa-solid fa-wheat-awn text-3xl text-secondary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">福建海鲜水产</h3>
+                    <p class="text-gray-600">产自福建沿海，鲜活捕捞，冷链配送，口感鲜嫩</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <!--预制菜图片插入位置 -->
+                    <img src="./sj/图片/农副产品.jpg" alt="农副产品" class="w-full h-48 object-cover rounded mb-4">
+                    <!--注释：修改src更换预制菜产品图 -->
+                    <i class="fa-solid fa-utensils text-3xl text-secondary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">农副产品</h3>
+                    <p class="text-gray-600">精选优质农田作物，自然生长，营养丰富</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <!--零食礼盒图片插入位置 -->
+                    <img src="./sj/图片/鲜冻畜禽.jpg" alt="鲜冻畜禽产品" class="w-full h-48 object-cover rounded mb-4">
+                    <!--注释：修改src更换食品礼盒图片 -->
+                    <i class="fa-solid fa-cookie text-3xl text-secondary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">鲜冻畜禽产品</h3>
+                    <p class="text-gray-600">正规养殖，现杀鲜送，肉质紧实，安全放心</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <!--进出口食品图片插入位置 -->
+                    <img src="./sj/图片/冻干蔬菜.jpg" alt="冻干蔬菜" class="w-full h-48 object-cover rounded mb-4">
+                    <!--注释：修改src更换进出口冷链仓储图片 -->
+                    <i class="fa-solid fa-ship text-3xl text-secondary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">冻干蔬菜</h3>
+                    <p class="text-gray-600">新鲜蔬菜急冻干燥，锁住营养，方便储存</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--企业优势-->
+    <section id="advantage" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-2">核心服务优势</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center max-w-5xl mx-auto">
+                <!--左侧优势板块配图位置 -->
+                <div>
+                    <img src="./sj/图片/核心实拍.jpg" alt="实拍" class="w-full rounded-lg shadow-sm">
+                    <!--注释：此处放置企业优势配套实拍图片 -->
+                </div>
+                <div class="space-y-5">
+                    <div class="flex gap-5 items-start">
+                        <div
+                            class="w-10 h-10 rounded-full bg-secondary text-white flex items-center justify-center shrink-0">
+                            1</div>
+                        <div>
+                            <h4 class="text-xl font-medium">进出口食材源头集采</h4>
+                            <p class="text-gray-600">依托海内外供应链资源，对接海外产地与福建本土种养基地，涵盖海产、畜禽、果蔬、农货等品类，源头把控食材品质。
+</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-5 items-start">
+                        <div
+                            class="w-10 h-10 rounded-full bg-secondary text-white flex items-center justify-center shrink-0">
+                            2</div>
+                        <div>
+                            <h4 class="text-xl font-medium">一体化冷链仓储配送</h4>
+                            <p class="text-gray-600">配备专属仓储库房、专业冷链运输链路，进出口货品全程温控储运，保障生鲜食材新鲜完好。</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-5 items-start">
+                        <div
+                            class="w-10 h-10 rounded-full bg-secondary text-white flex items-center justify-center shrink-0">
+                            3</div>
+                        <div>
+                            <h4 class="text-xl font-medium">多品类进出口食品运营</h4>
+                            <p class="text-gray-600">主营海外奶粉、麦片、红酒进口；深耕福建海鲜水产、冻干蔬菜、农副产品等本土特产出口业务，可承接食品相关业务。</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-5 items-start">
+                        <div
+                            class="w-10 h-10 rounded-full bg-secondary text-white flex items-center justify-center shrink-0">
+                            4</div>
+                        <div>
+                            <h4 class="text-xl font-medium">海内外多渠道稳定供货</h4>
+                            <p class="text-gray-600">对内面向商超、餐饮、团餐稳定供货，对外主打澳洲海外市场出口业务，海内外双向渠道保障货品长效供应</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--咨询表单板块，左侧联系板块保留原有绿色，表单结构与留学页面一致-->
+    <section id="contact" class="py-16 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-3 justify-center">
+                    <i class="fa-solid fa-headset text-3xl text-secondary"></i>
+                    <h2 class="text-3xl font-bold">业务在线咨询</h2>
+                </div>
+                <div class="w-20 h-1 bg-secondary mx-auto mt-3"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                <!--左侧联系方式面板，颜色保持原有secondary绿色不变-->
+                <div class="bg-white p-8 rounded-3xl text-dark shadow-sm border border-gray-100">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-location-pin text-secondary"></i>
+                        线下联系方式
+                    </h3>
+                    <div class="space-y-5">
+                        <div class="flex gap-4 items-start">
+                            <i class="fa-solid fa-location-dot mt-1 text-2xl text-secondary"></i>
+                            <span>福州市闽侯县甘蔗街道昙石山东大道10号</span>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <i class="fa-solid fa-phone mt-1 text-2xl text-secondary"></i>
+                            <span>咨询热线：0591-22986763</span>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <i class="fa-solid fa-mobile-screen mt-1 text-2xl text-secondary"></i>
+                            <span>食品业务顾问：13905007992（微信同手机号）</span>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <i class="fa-solid fa-envelope mt-1 text-2xl text-secondary"></i>
+                            <span>邮箱：johnjiang123@hotmail.com</span>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <i class="fa-solid fa-clock mt-1 text-2xl text-secondary"></i>
+                            <span>工作日 周一至周五 早上8:00-18:00</span>
+                        </div>
+                    </div>
+                </div>
+                <!--右侧表单结构、校验逻辑完全复刻代码1-->
+                <div class="bg-white p-6 rounded-3xl shadow-sm">
+                    <form class="space-y-4" id="foodForm">
+                        <input type="text" placeholder="您的姓名"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:border-primary"
+                            id="userName" />
+                        <p id="nameError" class="text-red-500 text-sm hidden">请填写您的姓名</p>
+
+                        <input type="tel" placeholder="联系电话"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:border-primary"
+                            id="phone" />
+                        <p id="phoneError" class="text-red-500 text-sm hidden">请输入正确的11位手机号码</p>
+
+                        <select
+                            class="w-full px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:border-primary"
+                            id="businessType">
+                            <option>选择咨询业务</option>
+                            <option>生鲜食材供货合作</option>
+                            <option>预制菜贴牌定制</option>
+                            <option>食品进出口代办</option>
+                            <option>节日食品礼盒定制</option>
+                        </select>
+                        <p id="businessError" class="text-red-500 text-sm hidden">请选择具体的咨询业务</p>
+
+                        <textarea placeholder="简单描述你的合作需求" rows="4"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:border-primary"
+                            id="message"></textarea>
+
+                        <button type="submit"
+                            class="w-full bg-primary text-white py-3 rounded-2xl hover:bg-blue-700 transition font-medium">
+                            提交业务咨询
+                        </button>
+                    </form>
+
+                    <script>
+                        const form = document.getElementById("foodForm");
+                        const userNameInput = document.getElementById("userName");
+                        const nameError = document.getElementById("nameError");
+                        const phoneInput = document.getElementById("phone");
+                        const phoneError = document.getElementById("phoneError");
+                        const businessSelect = document.getElementById("businessType");
+                        const businessError = document.getElementById("businessError");
+                        const phoneReg = /^1[3-9]\d{9}$/;
+
+                        form.addEventListener("submit", function (e) {
+                            e.preventDefault();
+                            const nameVal = userNameInput.value.trim();
+                            const phoneVal = phoneInput.value.trim();
+                            const businessVal = businessSelect.value;
+                            let checkPass = true;
+
+                            if (nameVal === '') {
+                                nameError.classList.remove("hidden");
+                                userNameInput.classList.add("border-red-500");
+                                checkPass = false;
+                            } else {
+                                nameError.classList.add("hidden");
+                                userNameInput.classList.remove("border-red-500");
+                            }
+
+                            if (!phoneReg.test(phoneVal)) {
+                                phoneError.classList.remove("hidden");
+                                phoneInput.classList.add("border-red-500");
+                                checkPass = false;
+                            } else {
+                                phoneError.classList.add("hidden");
+                                phoneInput.classList.remove("border-red-500");
+                            }
+
+                            if (businessVal === "选择咨询业务") {
+                                businessError.classList.remove("hidden");
+                                businessSelect.classList.add("border-red-500");
+                                checkPass = false;
+                            } else {
+                                businessError.classList.add("hidden");
+                                businessSelect.classList.remove("border-red-500");
+                            }
+
+                            if (checkPass) {
+                                alert("食品业务咨询表单提交成功，顾问会尽快联系您！");
+                            }
+                        });
+                        userNameInput.addEventListener("input", () => {
+                            nameError.classList.add("hidden");
+                            userNameInput.classList.remove("border-red-500");
+                        })
+                        phoneInput.addEventListener("input", () => {
+                            phoneError.classList.add("hidden");
+                            phoneInput.classList.remove("border-red-500");
+                        })
+                        businessSelect.addEventListener("change", () => {
+                            businessError.classList.add("hidden");
+                            businessSelect.classList.remove("border-red-500");
+                        })
+                    </script>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--页脚-->
+    <footer class="bg-dark text-white py-10">
+        <div class="container mx-auto px-4 text-center">
+            <p>© 2026 天骏（福州）食品有限公司 版权所有 | 隶属于天骏集团</p>
+        </div>
+    </footer>
+
+    <!--导航滚动高亮JS-->
+    <script>
+        // 滚动导航高亮
+        const sections = document.querySelectorAll("section[id]");
+        const navItems = document.querySelectorAll('.nav-item');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(sec => {
+                const top = sec.offsetTop;
+                const height = sec.offsetHeight;
+                if (window.scrollY >= top - 200) current = sec.getAttribute('id');
+            })
+            navItems.forEach(item => {
+                item.classList.remove('nav-active');
+                if (item.getAttribute('href') === `#${current}`) {
+                    item.classList.add('nav-active');
+                }
+            })
+        })
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>天骏（福州）留学移民咨询有限公司 | 澳洲出境一站式服务</title>
+    <!-- 字体图标库 -->
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <!-- 本地Tailwind样式 -->
+    <script src="./sj/tailwindcss.css"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    // 奶油风配色：暖米、浅奶咖、柔和主蓝
+                    colors: {
+                        primary: "#165DFF",
+                        secondary: "#b48b69",
+                        light: "#fff9f3",
+                        dark: "#443b32",
+                        deepBlue: "#0b2b52",
+                        tagBlue: "#e8f1ff",
+                        cream: "#fff5ec",
+                        creamDark: "#f3e4d6"
+                    },
+                    fontFamily: {
+                        sans: ["Microsoft YaHei", "sans-serif"],
+                    },
+                },
+            },
+        };
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            /* 奶油风悬浮-柔和放大阴影 */
+            .card-hover {
+                @apply transition-all duration-300 hover:shadow-xl hover:scale-[1.02];
+            }
+            /* 导航选中高亮样式 */
+            .nav-active{
+                @apply text-primary border-b-2 border-primary;
+            }
+            /* 板块标题分隔线 */
+            .section-title-line{
+                @apply w-12 h-1 bg-secondary mt-3 mx-auto
+            }
+            /* 奶油圆角通用样式 */
+            .cream-box{
+                @apply bg-cream rounded-3xl p-6 shadow-sm
+            }
+        }
+    </style>
+</head>
+
+<!-- 整体页面背景设置奶油米白色 -->
+
+<body class="bg-cream text-dark overflow-x-hidden">
+    <!-- 导航栏：白底黑字 -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <a href="./天骏集团TJ-GROUP 官方官网.html">
+                    <img src="./sj/图片/天骏.png" width="125px" alt="logo">
+                </a>
+                <div class="hidden sm:block">
+                    <h2 class="text-dark font-bold text-lg">留学移民部门</h2>
+                </div>
+            </div>
+            <!--电脑端导航-->
+            <nav class="hidden md:flex gap-8 font-medium text-gray-700">
+                <a href="./天骏集团TJ-GROUP 官方官网.html" class="nav-item py-1 hover:text-primary transition-all">集团首页</a>
+                <a href="#about" class="nav-item nav-active py-1 transition-all">企业概况</a>
+                <a href="#service" class="nav-item py-1 hover:text-primary transition-all">全套业务</a>
+                <a href="#project" class="nav-item py-1 hover:text-primary transition-all">王牌项目</a>
+                <a href="#contact" class="nav-item py-1 hover:text-primary transition-all">在线咨询</a>
+            </nav>
+            <!--移动端汉堡按钮-->
+            <button class="md:hidden text-2xl text-dark" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        <!--移动端下拉菜单-->
+        <div id="mobileMenu" class="hidden md:hidden bg-white px-4 py-3">
+            <div class="flex flex-col gap-4">
+                <a href="./天骏集团TJ-GROUP 官方官网.html" class="mobile-nav-item py-1 text-gray-700">集团首页</a>
+                <a href="#about" class="mobile-nav-item py-1 nav-active">企业概况</a>
+                <a href="#service" class="mobile-nav-item py-1 text-gray-700">全套业务</a>
+                <a href="#project" class="mobile-nav-item py-1 text-gray-700">王牌项目</a>
+                <a href="#contact" class="mobile-nav-item py-1 text-gray-700">在线咨询</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 横幅区块｜奶油风渐变背景、增加装饰图标、预留宣传图片位置 -->
+    <section class="bg-gradient-to-br from-[#c69c7b] to-secondary">
+        <div class="container mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+            <div class="text-white">
+                <!-- 顶部标签 + 装饰小图标 -->
+                <span class="bg-white/20 px-4 py-2 rounded-full text-sm inline-flex items-center gap-2">
+                    <i class="fa-solid fa-earth-oceania"></i>
+                    澳大利亚专属出入境服务商
+                </span>
+                <h1 class="text-[clamp(1.8rem,4vw,3rem)] font-bold mt-5 leading-tight">
+                    澳洲留学 · 移民 · 482工签一站式办理
+                </h1>
+                <p class="mt-5 text-creamDark text-lg leading-relaxed">
+                    正规出入境中介资质，深耕澳洲政策多年，覆盖八大名校申请、TAFE职业教育、12-18岁青少年插班研学、全家移民、雇主担保签证、文书翻译全套服务
+                </p>
+                <a href="#contact"
+                    class="inline-flex items-center gap-2 mt-8 bg-cream text-dark px-8 py-3 rounded-2xl font-medium hover:shadow-lg transition">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    免费评估方案
+                </a>
+            </div>
+            <!-- 右侧预留宣传大图位置，奶油风半透明装饰面板 -->
+            <div class="hidden md:block">
+                <div class="cream-box bg-white/20 backdrop-blur-md">
+                    <!-- 此处放置业务宣传图片 -->
+                    <div class="h-60 rounded-2xl overflow-hidden mb-5 bg-creamDark flex items-center justify-center">
+                        
+                        <img src="./sj/图片/歌剧院.jpg" alt="澳洲留学移民宣传" class="w-full h-full object-cover">
+                        <!-- <img src="./sj/图片/澳洲宣传图.jpg" alt="澳洲留学移民宣传" class="w-full h-full object-cover"> -->
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check-circle text-2xl text-green-200"></i>
+                            <span class="text-dark">澳洲八大名校录取申请</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check-circle text-2xl text-green-200"></i>
+                            <span class="text-dark">技术、投资、家庭团聚移民通道</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check-circle text-2xl text-green-200"></i>
+                            <span class="text-dark">482雇主担保工作签证全流程</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check-circle text-2xl text-green-200"></i>
+                            <span class="text-dark">低龄中学生澳洲短期插班研学</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 公司概况｜奶油圆角卡片、装饰图标、可插入企业实拍图片 -->
+    <section id="about" class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <!-- 左侧企业宣传图片预留 -->
+                 
+                <div class="cream-box h-80 flex items-center justify-center">
+                    
+                    
+                    <img src="./sj/图片/门头.png" alt="公司实景" height="200px" class="w-full h-full object-cover rounded-2xl">
+                    <!--<img src="./sj/图片/公司环境.jpg" alt="公司实景" class="w-full h-full object-cover rounded-2xl">-->
+                </div>
+                <!-- 右侧文字介绍 -->
+                <div>
+                    <div class="flex items-center gap-3">
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i
+                            class="fa-solid fa-info-circle text-3xl text-secondary"></i>
+                        <h2 class="text-3xl font-bold text-dark">公司概况</h2>
+                    </div>
+                    <div class="section-title-line"></div>
+                    <p class="mt-6 text-dark leading-loose text-lg">
+                        天骏(福州)留学移民咨询有限公司，专注提供卓越的赴澳留学与移民服务解决方案。
+                        自成立以来，天骏移民始终坚守专业、诚信、高效的服务理念。凭借对澳大利亚教育体系、
+                        移民政策的深度洞悉，以及一支由资深顾问组成的专业团队，为客户量身定制精准方案。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 全套出境服务板块 —— 图文混合布局，预留图片插入位置 -->
+    <section id="service" class="py-16 bg-creamDark">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-10">
+                <div class="inline-flex items-center gap-3">
+                    <i class="fa-solid fa-briefcase-medical text-3xl text-secondary"></i>
+                    <h2 class="text-3xl font-bold">全套出境服务</h2>
+                </div>
+                <div class="section-title-line"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!--1.澳洲留学卡片 图文结构-->
+                <div class="cream-box card-hover">
+
+                    <!--【在此处插入业务图片：<img src="图片地址" alt="澳洲留学" class="w-full h-48 object-cover rounded-xl">】-->
+                    <div class="w-full h-48 rounded-xl overflow-hidden bg-white mb-4">
+                        <img src="./sj/图片/留学.jpg" alt="">
+                        <!-- 替换上面注释位置，放入你的业务配图 -->
+                    </div>
+                    <h3 class="text-xl font-bold mt-2 mb-3">全阶段澳洲留学</h3>
+                    <ul class="text-dark space-y-2">
+                        <li>• 澳洲八大本科、硕士、博士申请</li>
+                        <li>• TAFFE公立职业技术院校办理</li>
+                        <li>• 中学预科、低龄留学生规划</li>
+                        <li>• 雅思备考规划、院校文书润色</li>
+                    </ul>
+                </div>
+                <!--2.移民服务卡片 图文结构-->
+                <div class="cream-box card-hover">
+                    <!--【在此处插入业务图片：<img src="图片地址" alt="澳洲移民服务" class="w-full h-48 object-cover rounded-xl">】-->
+                    <div class="w-full h-48 rounded-xl overflow-hidden bg-white mb-4">
+                        <img src="./sj/图片/澳洲移民通道.jpg" alt="">
+                    </div>
+                    <h3 class="text-xl font-bold mt-2 mb-3">澳洲移民通道</h3>
+                    <ul class="text-dark space-y-2">
+                        <li>• 技术移民职业评估、分数测算</li>
+                        <li>• 商业投资移民项目办理</li>
+                        <li>• 父母、配偶、子女家庭团聚签</li>
+                        <li>• 移民政策实时更新、方案调整</li>
+                    </ul>
+                </div>
+                <!--3.482工签卡片 图文结构-->
+                <div class="cream-box card-hover">
+                    <!--【在此处插入业务图片：<img src="图片地址" alt="482雇主工签" class="w-full h-48 object-cover rounded-xl">】-->
+                    <div class="w-full h-48 rounded-xl overflow-hidden bg-white mb-4">
+                        <img src="./sj/图片/482.png" alt="">
+                    </div>
+                    <h3 class="text-xl font-bold mt-2 mb-3">482雇主担保工签</h3>
+                    <ul class="text-dark space-y-2">
+                        <li>• 紧缺职业匹配和资质评估</li>
+                        <li>• 澳洲本地合规雇主资源对接</li>
+                        <li>• 签证材料整理递交跟进</li>
+                        <li>• 工签转永久居留规划</li>
+                    </ul>
+                </div>
+                <!--4.青少年研学卡片 图文结构-->
+                <div class="cream-box card-hover">
+                    <!--【在此处插入业务图片：<img src="图片地址" alt="低龄插班研学" class="w-full h-48 object-cover rounded-xl">】-->
+                    <div class="w-full h-48 rounded-xl overflow-hidden bg-white mb-4">
+                        <img src="./sj/图片/研学1.jpg" alt="">
+                    </div>
+                    <h3 class="text-xl font-bold mt-2 mb-3">青少年插班研学</h3>
+                    <ul class="text-dark space-y-2">
+                        <li>• 12-18岁澳洲本地中学全真插班</li>
+                        <li>• 寄宿家庭安置、校园生活对接</li>
+                        <li>• 短期语言沉浸式提升训练</li>
+                        <li>• 为日后低龄留学积累背景</li>
+                    </ul>
+                </div>
+                <!--5.签证代办卡片 图文结构-->
+                <div class="cream-box card-hover">
+                    <div class="w-full h-48 rounded-xl overflow-hidden bg-white mb-4">
+                        <img src="./sj/图片/签证代办.png" alt="">
+                        <!--【在此处插入业务图片：<img src="图片地址" alt="澳洲签证代办" class="w-full h-48 object-cover rounded-xl">】-->
+                    </div>
+                    <h3 class="text-xl font-bold mt-2 mb-3">各类澳洲签证代办</h3>
+                    <ul class="text-dark space-y-2">
+                        <li>• 学生签证多次递交办理</li>
+                        <li>• 旅游签、探亲签、商务签证</li>
+                        <li>• 材料公证、使馆加急通道</li>
+                    </ul>
+                </div>
+                <!--6.文书翻译卡片 图文结构-->
+                <div class="cream-box card-hover">
+                    <!--【在此处插入业务图片：<img src="图片地址" alt="文书翻译服务" class="w-full h-48 object-cover rounded-xl">】-->
+                    <div class="w-full h-48 rounded-xl overflow-hidden bg-white mb-4">
+                        <img src="./sj/图片/文书翻译.png" alt="">
+                    </div>
+                    <h3 class="text-xl font-bold mt-2 mb-3">文书翻译服务</h3>
+                    <ul class="text-dark space-y-2">
+                        <li>• 留学PS、推荐信定制撰写</li>
+                        <li>• 证件、成绩单、公证材料翻译</li>
+                        <li>• 移民申请材料英文润色校对</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--王牌主推项目｜图文混合布局，预留图片插槽 -->
+    <section id="project" class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-3">
+                    <i class="fa-solid fa-star text-3xl text-secondary"></i>
+                    <h2 class="text-3xl font-bold">王牌主推项目</h2>
+                </div>
+                <div class="section-title-line"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!--项目1 澳洲八大-->
+                <div class="overflow-hidden rounded-3xl shadow-md cream-box group">
+
+                    <!--【在此插入项目配图：<img src="图片路径" alt="澳洲八大院校" class="w-full h-48 object-cover rounded-2xl">】-->
+                    <div class="h-48 rounded-2xl overflow-hidden bg-primary/10">
+                        <img src="./sj/图片/八大名校2.jpg" alt="" height="200px">
+                    </div>
+                    <div class="pt-6">
+                        <h4 class="text-xl font-bold">澳洲八大名校直通申请</h4>
+                        <p class="mt-2 text-dark/70">墨尔本、悉尼、新南威尔士等顶尖院校，定制背景提升方案，冲刺名校录取offer</p>
+                    </div>
+                </div>
+                <!--项目2 TAFE留学-->
+                <div class="overflow-hidden rounded-3xl shadow-md cream-box group">
+                    <!--【在此插入项目配图：<img src="图片路径" alt="TAFE职业院校" class="w-full h-48 object-cover rounded-2xl">】-->
+                    <div class="h-48 rounded-2xl overflow-hidden bg-secondary/10">
+                        <img src="./sj/图片/tife.jpg" alt="">
+                    </div>
+                    <div class="pt-6">
+                        <h4 class="text-xl font-bold">TAFE职业技术留学</h4>
+                        <p class="mt-2 text-dark/70">澳洲公立技术学院，高就业率，学费亲民，读完即可走技术移民通道</p>
+                    </div>
+                </div>
+                <!--项目3 低龄插班研学-->
+                <div class="overflow-hidden rounded-3xl shadow-md cream-box group">
+                    <!--【在此插入项目配图：<img src="图片路径" alt="12-18岁中学插班研学" class="w-full h-48 object-cover rounded-2xl">】-->
+                    <div class="h-48 rounded-2xl overflow-hidden bg-[#2578b9]/10">
+                        <img src="./sj/图片/研学2.jpg" alt="">
+                    </div>
+                    <div class="pt-6">
+                        <h4 class="text-xl font-bold">12-18岁中学插班研学</h4>
+                        <p class="mt-2 text-dark/70">进入澳洲本土中学跟读课程，沉浸式海外课堂体验，锻炼英语口语能力</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--在线咨询区块｜奶油柔和圆角表单，原有表单校验逻辑完整保留-->
+    <section id="contact" class="py-16 bg-creamDark">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-3">
+                    <i class="fa-solid fa-headset text-3xl text-secondary"></i>
+                    <h2 class="text-3xl font-bold">业务在线咨询</h2>
+                </div>
+                <div class="section-title-line"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                <!--左侧联系方式面板-->
+                <div class="bg-secondary p-8 rounded-3xl text-white">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-location-pin"></i>
+                        线下联系方式
+                    </h3>
+                    <div class="space-y-5">
+                        <div class="flex gap-4 items-start">
+                            <i class="fa-solid fa-location-dot mt-1 text-2xl"></i>
+                            <span>福建省福州市闽侯县甘蔗街道昙石山东大道综合楼5层</span>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <i class="fa-solid fa-phone mt-1 text-2xl"></i>
+                            <span>咨询热线：0591-22986763</span>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <i class="fa-solid fa-mobile-screen mt-1 text-2xl"></i>
+                            <span>蒋顾问：13905007992（微信同手机号）</span>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <i class="fa-solid fa-envelope mt-1 text-2xl"></i>
+                            <span>邮箱：johnjiang123@hotmail.com</span>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <i class="fa-solid fa-clock mt-1 text-2xl"></i>
+                            <span>工作日 周一至周五 早上8:00-18:00</span>
+                        </div>
+                    </div>
+                </div>
+                <!--右侧表单，原有表单JS校验完全不变-->
+                <div class="cream-box">
+                    <form class="space-y-4" id="studyForm">
+                        <input type="text" placeholder="您的姓名"
+                            class="w-full px-4 py-3 border border-secondary/20 rounded-2xl focus:outline-none focus:border-primary"
+                            id="userName" />
+                        <p id="nameError" class="text-red-500 text-sm hidden">请填写您的姓名</p>
+
+                        <input type="tel" placeholder="联系电话"
+                            class="w-full px-4 py-3 border border-secondary/20 rounded-2xl focus:outline-none focus:border-primary"
+                            id="phone" />
+                        <p id="phoneError" class="text-red-500 text-sm hidden">请输入正确的11位手机号码</p>
+
+                        <select
+                            class="w-full px-4 py-3 border border-secondary/20 rounded-2xl focus:outline-none focus:border-primary"
+                            id="businessType">
+                            <option>选择咨询业务</option>
+                            <option>澳洲八大院校留学申请</option>
+                            <option>TAFE职业教育申请</option>
+                            <option>12-18岁澳洲插班研学</option>
+                            <option>澳洲技术/投资/家庭移民</option>
+                            <option>482雇主担保工作签证</option>
+                            <option>文书翻译、签证办理服务</option>
+                        </select>
+                        <p id="businessError" class="text-red-500 text-sm hidden">请选择具体的咨询业务</p>
+
+                        <textarea placeholder="简单描述你的出国需求" rows="4"
+                            class="w-full px-4 py-3 border border-secondary/20 rounded-2xl focus:outline-none focus:border-primary"
+                            id="message"></textarea>
+
+                        <button type="submit"
+                            class="w-full bg-primary text-white py-3 rounded-2xl hover:bg-blue-700 transition font-medium">
+                            提交出国咨询
+                        </button>
+                    </form>
+
+                    <script>
+                        const form = document.getElementById("studyForm");
+                        const userNameInput = document.getElementById("userName");
+                        const nameError = document.getElementById("nameError");
+                        const phoneInput = document.getElementById("phone");
+                        const phoneError = document.getElementById("phoneError");
+                        const businessSelect = document.getElementById("businessType");
+                        const businessError = document.getElementById("businessError");
+                        const phoneReg = /^1[3-9]\d{9}$/;
+
+                        form.addEventListener("submit", function (e) {
+                            e.preventDefault();
+                            const nameVal = userNameInput.value.trim();
+                            const phoneVal = phoneInput.value.trim();
+                            const businessVal = businessSelect.value;
+                            let checkPass = true;
+
+                            if (nameVal === '') {
+                                nameError.classList.remove("hidden");
+                                userNameInput.classList.add("border-red-500");
+                                checkPass = false;
+                            } else {
+                                nameError.classList.add("hidden");
+                                userNameInput.classList.remove("border-red-500");
+                            }
+
+                            if (!phoneReg.test(phoneVal)) {
+                                phoneError.classList.remove("hidden");
+                                phoneInput.classList.add("border-red-500");
+                                checkPass = false;
+                            } else {
+                                phoneError.classList.add("hidden");
+                                phoneInput.classList.remove("border-red-500");
+                            }
+
+                            if (businessVal === "选择咨询业务") {
+                                businessError.classList.remove("hidden");
+                                businessSelect.classList.add("border-red-500");
+                                checkPass = false;
+                            } else {
+                                businessError.classList.add("hidden");
+                                businessSelect.classList.remove("border-red-500");
+                            }
+
+                            if (checkPass) {
+                                alert("留学移民咨询表单提交成功，顾问会尽快联系您！");
+                            }
+                        });
+                        userNameInput.addEventListener("input", () => {
+                            nameError.classList.add("hidden");
+                            userNameInput.classList.remove("border-red-500");
+                        })
+                        phoneInput.addEventListener("input", () => {
+                            phoneError.classList.add("hidden");
+                            phoneInput.classList.remove("border-red-500");
+                        })
+                        businessSelect.addEventListener("change", () => {
+                            businessError.classList.add("hidden");
+                            businessSelect.classList.remove("border-red-500");
+                        })
+                    </script>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-deepBlue py-10 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <img src="./sj/图片/天骏.png" width="180px" alt="logo" class="mx-auto mb-4">
+            <h3 class="text-xl font-bold mb-2">天骏集团 · 留学移民分公司</h3>
+            <p class="text-gray-300">天成致远 · 骏启华章</p>
+            <p class="text-sm text-gray-400 mt-4">© 2026 天骏公司 版权所有</p>
+        </div>
+    </footer>
+
+    <!--移动端菜单、滚动高亮JS-->
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+        const sections = document.querySelectorAll("section[id]");
+        const navItems = document.querySelectorAll(".nav-item");
+        const mobileNavItems = document.querySelectorAll(".mobile-nav-item");
+        window.addEventListener("scroll", () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (window.scrollY >= sectionTop - 120) {
+                    current = section.getAttribute('id');
+                }
+            })
+            navItems.forEach(item => {
+                item.classList.remove('nav-active');
+                if (item.getAttribute('href') === `#${current}`) {
+                    item.classList.add('nav-active');
+                }
+            })
+            mobileNavItems.forEach(item => {
+                item.classList.remove('nav-active');
+                if (item.getAttribute('href') === `#${current}`) {
+                    item.classList.add('nav-active');
+                }
+            })
+        })
+    </script>
+</body>
+
+</html>
